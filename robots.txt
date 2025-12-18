@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://robertoshsendifar.github.io/post-sitemap.xml
+Sitemap: https://robertoshsendifar.github.io/sitemap.rss
